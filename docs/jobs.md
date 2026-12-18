@@ -10,11 +10,11 @@
 | Location | JUD. DOLJ, MUN. CRAIOVA, ALEEA 1 CASTANILOR, NR.2A, BL.65A1, SC.2, ET.1, AP.4 |
 | Website | [https://www.qualitest.com](https://www.qualitest.com) |
 | Careers | [https://careers.quality-ai.com/](https://careers.quality-ai.com/) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (15)
+## Current Job Listings (16)
 
-_Generated: 2026-12-17T12:26:25.774Z_
+_Generated: 2026-12-18T12:01:15.882Z_
 
 ### Functional Verification Engineer
 
@@ -58,16 +58,16 @@ _Generated: 2026-12-17T12:26:25.774Z_
 - **Location:** București
 - **Status:** scraped
 
-### Senior DSP Engineer - Radio & Communications
+### Senior FPGA Engineer - Radio & Communications
 
-- **URL:** [https://careers.quality-ai.com/job/Bucharest-Senior-DSP-Engineer-Radio-&-Communications/54011244/](https://careers.quality-ai.com/job/Bucharest-Senior-DSP-Engineer-Radio-&-Communications/54011244/)
+- **URL:** [https://careers.quality-ai.com/job/Bucharest-Senior-FPGA-Engineer-Radio-&-Communications/60724744/](https://careers.quality-ai.com/job/Bucharest-Senior-FPGA-Engineer-Radio-&-Communications/60724744/)
 - **Work Mode:** on-site
 - **Location:** București
 - **Status:** scraped
 
-### Senior FPGA Engineer - Radio & Communications
+### Senior DSP Engineer - Radio & Communications
 
-- **URL:** [https://careers.quality-ai.com/job/Bucharest-Senior-FPGA-Engineer-Radio-&-Communications/60724744/](https://careers.quality-ai.com/job/Bucharest-Senior-FPGA-Engineer-Radio-&-Communications/60724744/)
+- **URL:** [https://careers.quality-ai.com/job/Bucharest-Senior-DSP-Engineer-Radio-&-Communications/54011244/](https://careers.quality-ai.com/job/Bucharest-Senior-DSP-Engineer-Radio-&-Communications/54011244/)
 - **Work Mode:** on-site
 - **Location:** București
 - **Status:** scraped
@@ -86,16 +86,16 @@ _Generated: 2026-12-17T12:26:25.774Z_
 - **Location:** București
 - **Status:** scraped
 
-### Technical Lead FPGA Engineer - Radio & Communications
+### Cyber Security Specialist
 
-- **URL:** [https://careers.quality-ai.com/job/Bucharest-Technical-Lead-FPGA-Engineer-Radio-&-Communications/57033744/](https://careers.quality-ai.com/job/Bucharest-Technical-Lead-FPGA-Engineer-Radio-&-Communications/57033744/)
+- **URL:** [https://careers.quality-ai.com/job/Bucharest-Cyber-Security-Specialist/62457944/](https://careers.quality-ai.com/job/Bucharest-Cyber-Security-Specialist/62457944/)
 - **Work Mode:** on-site
 - **Location:** București
 - **Status:** scraped
 
-### Cyber Security Specialist
+### Technical Lead FPGA Engineer - Radio & Communications
 
-- **URL:** [https://careers.quality-ai.com/job/Bucharest-Cyber-Security-Specialist/62457944/](https://careers.quality-ai.com/job/Bucharest-Cyber-Security-Specialist/62457944/)
+- **URL:** [https://careers.quality-ai.com/job/Bucharest-Technical-Lead-FPGA-Engineer-Radio-&-Communications/57033744/](https://careers.quality-ai.com/job/Bucharest-Technical-Lead-FPGA-Engineer-Radio-&-Communications/57033744/)
 - **Work Mode:** on-site
 - **Location:** București
 - **Status:** scraped
@@ -111,6 +111,13 @@ _Generated: 2026-12-17T12:26:25.774Z_
 
 - **URL:** [https://careers.quality-ai.com/job/Bucharest-Senior-QA-Automation-Engineer-Python-&-Playwright/62402644/](https://careers.quality-ai.com/job/Bucharest-Senior-QA-Automation-Engineer-Python-&-Playwright/62402644/)
 - **Work Mode:** on-site
+- **Location:** București
+- **Status:** scraped
+
+### Cyber Security Incident Manager (remote/contract)
+
+- **URL:** [https://careers.quality-ai.com/job/Bucharest-Cyber-Security-Incident-Manager-%28remotecontract%29/62487544/](https://careers.quality-ai.com/job/Bucharest-Cyber-Security-Incident-Manager-%28remotecontract%29/62487544/)
+- **Work Mode:** remote
 - **Location:** București
 - **Status:** scraped
 
